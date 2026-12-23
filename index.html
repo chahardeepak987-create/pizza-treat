@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pizza Treat’s near the bus stand in Charkhi Dadri. Open 9:30 AM to 9:00 PM. Call 999-1888-664 or browse the menu.">
+  <title>Pizza Treat’s | Menu &amp; directions · Charkhi Dadri</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="menu.js" defer></script>
+</head>
+<body id="home">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="handset" viewBox="0 0 24 24"><path d="M7 3H4a2 2 0 0 0-2 2.2C3.2 14 10 20.8 18.8 22A2 2 0 0 0 21 20v-3.4a2 2 0 0 0-1.6-2l-3.2-.7a2 2 0 0 0-1.9.6l-1.2 1.2a16 16 0 0 1-5-5l1.3-1.3a2 2 0 0 0 .5-2L9 4.5A2 2 0 0 0 7 3Z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="glass" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5"/></symbol>
+  </svg>
+  <a class="skip" href="#menu">Skip to menu</a>
+  <header>
+    <div class="wrap bar">
+      <a class="name" href="#home">Pizza Treat’s</a>
+      <nav aria-label="Main"><a href="#menu">Menu</a><a href="about.html">About us</a><a href="#visit">Contact</a></nav>
+      <a class="btn dark maps" href="https://www.google.com/maps/search/?api=1&amp;query=Pizza%20Treat%27s%20Near%20Bus%20Stand%20Charkhi%20Dadri%20Haryana" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pin"/></svg>Directions</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-grid">
+        <div class="intro">
+          <p class="eyebrow"><span></span>Charkhi Dadri, Haryana</p>
+          <h1 id="title">Fresh dough.<br><em>Hot pizza.</em></h1>
+          <p class="lead">Pick a pizza, add a side and cool off with a shake. Find us near the Charkhi Dadri bus stand.</p>
+          <a class="btn light" href="#menu">Explore the menu</a>
+          <div class="quick"><span><time datetime="09:30">9:30 AM</time> – <time datetime="21:00">9:00 PM</time></span><a href="tel:+919991888664" class="phone"><svg aria-hidden="true"><use href="#handset"/></svg>999-1888-664</a></div>
+        </div>
+        <div class="art">
+          <img src="pizza.png" alt="Illustration of a vegetable pizza with a slice pulled out" width="1254" height="1254" fetchpriority="high">
+          <svg class="rays" viewBox="0 0 80 74" aria-hidden="true"><path d="m11 14 31 29M52 4l5 28M3 52l28 5"/></svg>
+        </div>
+      </div>
+    </section>
+    <div class="checks" aria-hidden="true"></div>
+    <section class="wrap menu" id="menu" aria-labelledby="menu-heading">
+      <div class="row">
+        <h2 id="menu-heading">Our menu</h2>
+        <label class="search" hidden><svg aria-hidden="true"><use href="#glass"/></svg><input type="search" id="search" placeholder="Search dishes or toppings" aria-label="Search dishes or toppings"></label>
+      </div>
+      <div id="filters" role="group" aria-label="Filter menu" hidden>
+        <button type="button" data-type="all" aria-pressed="true">All</button>
+        <button type="button" data-type="pizza" aria-pressed="false">Pizzas</button>
+        <button type="button" data-type="combos" aria-pressed="false">Combos</button>
+        <button type="button" data-type="burgers" aria-pressed="false">Burgers</button>
+        <button type="button" data-type="wrap" aria-pressed="false">Wraps &amp; sandwiches</button>
+        <button type="button" data-type="pasta" aria-pressed="false">Pasta &amp; sides</button>
+        <button type="button" data-type="tandoor" aria-pressed="false">Tandoor</button>
+        <button type="button" data-type="asian" aria-pressed="false">Chinese &amp; momos</button>
+        <button type="button" data-type="salad" aria-pressed="false">Salads &amp; rice</button>
+        <button type="button" data-type="drinks" aria-pressed="false">Drinks</button>
+        <button type="button" data-type="dessert" aria-pressed="false">Desserts</button>
+      </div>
+      <label class="picker" hidden>Category<select id="category"><option value="all">All</option><option value="pizza">Pizzas</option><option value="combos">Combos</option><option value="burgers">Burgers</option><option value="wrap">Wraps &amp; sandwiches</option><option value="pasta">Pasta &amp; sides</option><option value="tandoor">Tandoor</option><option value="asian">Chinese &amp; momos</option><option value="salad">Salads &amp; rice</option><option value="drinks">Drinks</option><option value="dessert">Desserts</option></select></label>
+      <p class="prices">Prices are in rupees, before tax. <strong>≈ means estimated.</strong> Regular pizzas have 4 slices, medium 6 and large 8.</p>
+      <p class="sr" role="status" id="status"></p>
+      <div id="empty" hidden><p>No dishes match your search.</p><button type="button" id="clear">Show all dishes</button></div>
+      <section class="group" data-group="pizza">
+        <h3>Simply Veg</h3>
+        <ul>
+          <li><h4>Queen Margherita</h4><p>Single cheese topping</p><div class="cost"><span>Regular <b>₹120</b></span><span>Medium <b>₹230</b></span><span>Large <b><i class="estimate" aria-label="Approximately">≈</i>₹350</b></span></div></li>
+          <li><h4>Cheese &amp; Tomato</h4><p>Tomato and cheese</p><div class="cost"><span>Regular <b>₹120</b></span><span>Medium <b>₹230</b></span><span>Large <b><i class="estimate" aria-label="Approximately">≈</i>₹350</b></span></div></li>
+          <li><h4>Cheese &amp; Onion</h4><p>Onion and cheese</p><div class="cost"><span>Regular <b>₹120</b></span><span>Medium <b>₹230</b></span><span>Large <b><i class="estimate" aria-label="Approximately">≈</i>₹350</b></span></div></li>
+          <li><h4>Cheese &amp; Corn</h4><p>Sweet corn and cheese</p><div class="cost"><span>Regular <b>₹120</b></span><span>Medium <b>₹230</b></span><span>Large <b><i class="estimate" aria-label="Approximately">≈</i>₹350</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="pizza">
+        <h3>Veg Mania</h3>
+        <ul>
+          <li><h4>Cheese Veggie Lovers</h4><p>Onion, tomato and capsicum</p><div class="cost"><span>Regular <b>₹180</b></span><span>Medium <b>₹320</b></span><span>Large <b><i class="estimate" aria-label="Approximately">≈</i>₹450</b></span></div></li>
+          <li><h4>Cheese Farm Fresh</h4><p>Onion, capsicum, mushroom and jalapeño</p><div class="cost"><span>Regular <b>₹180</b></span><span>Medium <b>₹320</b></span><span>Large <b><i class="estimate" aria-label="Approximately">≈</i>₹450</b></span></div></li>
+          <li><h4>Cheese Yummy</h4><p>Onion, tomato, capsicum and golden corn</p><div class="cost"><span>Regular <b>₹180</b></span><span>Medium <b>₹320</b></span><span>Large <b><i class="estimate" aria-label="Approximately">≈</i>₹450</b></span></div></li>
+          <li><h4>Cheese Mexican</h4><p>Onion, capsicum and red paprika</p><div class="cost"><span>Regular <b>₹180</b></span><span>Medium <b>₹320</b></span><span>Large <b><i class="estimate" aria-label="Approximately">≈</i>₹450</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="pizza">
+        <h3>Spicy Mania</h3>
+        <ul>
+          <li><h4>Cheese Peppy Paneer</h4><p>Capsicum, red paprika and paneer</p><div class="cost"><span>Regular <b><i class="estimate" aria-label="Approximately">≈</i>₹210</b></span><span>Medium <b><i class="estimate" aria-label="Approximately">≈</i>₹370</b></span><span>Large <b>₹510</b></span></div></li>
+          <li><h4>Cheese Delight</h4><p>Black olives, golden corn and jalapeño</p><div class="cost"><span>Regular <b><i class="estimate" aria-label="Approximately">≈</i>₹210</b></span><span>Medium <b><i class="estimate" aria-label="Approximately">≈</i>₹370</b></span><span>Large <b>₹510</b></span></div></li>
+          <li><h4>Cheese Spice Tango</h4><p>Capsicum, golden corn, red paprika and jalapeño</p><div class="cost"><span>Regular <b><i class="estimate" aria-label="Approximately">≈</i>₹210</b></span><span>Medium <b><i class="estimate" aria-label="Approximately">≈</i>₹370</b></span><span>Large <b>₹510</b></span></div></li>
+          <li><h4>Cheese Fungi</h4><p>Capsicum, red paprika, jalapeño and mushroom</p><div class="cost"><span>Regular <b><i class="estimate" aria-label="Approximately">≈</i>₹210</b></span><span>Medium <b><i class="estimate" aria-label="Approximately">≈</i>₹370</b></span><span>Large <b>₹510</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="pizza">
+        <h3>Supreme Mania</h3>
+        <ul>
+          <li><h4>Cheese Punjabi</h4><p>Onion, tomato, capsicum, baby corn, paneer and jalapeño</p><div class="cost"><span>Regular <b>₹240</b></span><span>Medium <b>₹420</b></span><span>Large <b>₹570</b></span></div></li>
+          <li><h4>Cheese Tandoori</h4><p>Paneer, onion, capsicum, mushroom and golden corn</p><div class="cost"><span>Regular <b>₹240</b></span><span>Medium <b>₹420</b></span><span>Large <b>₹570</b></span></div></li>
+          <li><h4>Cheese Wonder Tango</h4><p>Capsicum, red paprika, jalapeño, black olives, baby corn and paneer</p><div class="cost"><span>Regular <b>₹240</b></span><span>Medium <b>₹420</b></span><span>Large <b>₹570</b></span></div></li>
+          <li><h4>Cheese Makhani</h4><p>Onion, capsicum, paneer and sweet corn</p><div class="cost"><span>Regular <b>₹240</b></span><span>Medium <b>₹420</b></span><span>Large <b>₹570</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="pizza">
+        <h3>Pizza Mania</h3>
+        <ul>
+          <li><h4>Veg Double</h4><p>Pick onion and capsicum, tomato and capsicum, or tomato and golden corn.</p><div class="cost"><span> <b>₹100</b></span></div></li>
+          <li><h4>Paneer Special</h4><p>Paneer and onion</p><div class="cost"><span> <b>₹110</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="pizza">
+        <h3>Pizza extras</h3>
+        <p class="sub">Add these prices to the cost of your pizza.</p>
+        <ul>
+          <li><h4>Extra toppings</h4><p>Choose from olives, onion, capsicum, paneer, mushroom, sweet corn, jalapeño, tomato, red paprika, baby corn or green chilli.</p><div class="cost"><span>Regular <b>₹30</b></span><span>Medium <b>₹50</b></span><span>Large <b>₹70</b></span></div></li>
+          <li><h4>Extra cheese</h4><div class="cost"><span>Regular <b>₹40</b></span><span>Medium <b>₹60</b></span><span>Large <b>₹80</b></span></div></li>
+          <li><h4>Cheese burst</h4><div class="cost"><span>Regular <b>₹60</b></span><span>Medium <b>₹90</b></span><span>Large <b>₹120</b></span></div></li>
+          <li><h4>Thin crust</h4><div class="cost"><span> <b>₹20</b></span></div></li>
+          <li><h4>Dip</h4><div class="cost"><span> <b>₹30</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="combos">
+        <h3>Meal combos</h3>
+        <ul>
+          <li><h4>Personal Combo</h4><p>Regular Veg Mania pizza, 750 ml Coke and small fries</p><div class="cost"><span> <b>₹270</b></span></div></li>
+          <li><h4>Share Combo</h4><p>Medium Veg Mania pizza, 750 ml Coke and garlic bread</p><div class="cost"><span> <b>₹430</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="burgers">
+        <h3>Burgers</h3>
+        <ul>
+          <li><h4>Aloo Tikki Burger</h4><p>Potato patty, mayonnaise and onion</p><div class="cost"><span>Regular <b>₹50</b></span><span>With cheese <b>₹65</b></span></div></li>
+          <li><h4>Spicy Burger</h4><p>Herb patty, chilli mayonnaise and onion</p><div class="cost"><span>Regular <b>₹55</b></span><span>With cheese <b>₹70</b></span></div></li>
+          <li><h4>Delight Burger</h4><p>Veg patty, Thousand Island dressing, onion and tomato</p><div class="cost"><span>Regular <b>₹60</b></span><span>With cheese <b>₹75</b></span></div></li>
+          <li><h4>Veggie Burger</h4><p>Veg patty, mayonnaise and lettuce</p><div class="cost"><span>Regular <b>₹70</b></span><span>With cheese <b>₹85</b></span></div></li>
+          <li><h4>Spicy Paneer Burger</h4><p>Paneer tikka, mayonnaise and onion</p><div class="cost"><span>Regular <b>₹90</b></span><span>With cheese <b>₹105</b></span></div></li>
+          <li><h4>Treat Burger</h4><p>Includes a cheese slice</p><div class="cost"><span> <b>₹110</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="wrap">
+        <h3>Wraps &amp; rolls</h3>
+        <ul>
+          <li><h4>Aloo Tikki Wrap</h4><div class="cost"><span>Regular <b>₹100</b></span><span>With cheese <b>₹130</b></span></div></li>
+          <li><h4>Veggie Wrap</h4><div class="cost"><span>Regular <b>₹110</b></span><span>With cheese <b>₹140</b></span></div></li>
+          <li><h4>Paneer Mexican Wrap</h4><div class="cost"><span>Regular <b>₹120</b></span><span>With cheese <b>₹150</b></span></div></li>
+          <li><h4>Mexican Roll</h4><div class="cost"><span> <b>₹120</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="wrap">
+        <h3>Sandwiches</h3>
+        <ul>
+          <li><h4>Veg Sandwich</h4><div class="cost"><span>Regular <b>₹100</b></span><span>With cheese <b>₹130</b></span></div></li>
+          <li><h4>Mexican Sandwich</h4><div class="cost"><span>Regular <b>₹100</b></span><span>With cheese <b>₹130</b></span></div></li>
+          <li><h4>Tandoori Paneer Sandwich</h4><div class="cost"><span>Regular <b>₹110</b></span><span>With cheese <b>₹140</b></span></div></li>
+          <li><h4>Mushroom Sandwich</h4><div class="cost"><span>Regular <b>₹120</b></span><span>With cheese <b>₹150</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="pasta">
+        <h3>Pasta</h3>
+        <ul>
+          <li><h4>Red Pasta</h4><div class="cost"><span> <b>₹120</b></span></div></li>
+          <li><h4>Tandoori Pasta</h4><div class="cost"><span> <b>₹140</b></span></div></li>
+          <li><h4>White Pasta</h4><div class="cost"><span> <b>₹150</b></span></div></li>
+          <li><h4>Mix Pasta</h4><div class="cost"><span> <b>₹160</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="pasta">
+        <h3>Fries</h3>
+        <ul>
+          <li><h4>French Fries</h4><div class="cost"><span>Medium <b>₹80</b></span><span>Large <b>₹100</b></span></div></li>
+          <li><h4>Masala Fries</h4><div class="cost"><span>Medium <b><i class="estimate" aria-label="Approximately">≈</i>₹90</b></span><span>Large <b><i class="estimate" aria-label="Approximately">≈</i>₹110</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="tandoor">
+        <h3>Tandoori paneer</h3>
+        <ul>
+          <li><h4>Paneer Tikka</h4><div class="cost"><span>Half <b>₹140</b></span><span>Full <b>₹230</b></span></div></li>
+          <li><h4>Afghani Paneer</h4><div class="cost"><span>Half <b>₹140</b></span><span>Full <b>₹230</b></span></div></li>
+          <li><h4>Lemon Paneer</h4><div class="cost"><span>Half <b>₹140</b></span><span>Full <b>₹230</b></span></div></li>
+          <li><h4>Malai Paneer</h4><div class="cost"><span>Half <b>₹150</b></span><span>Full <b>₹240</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="asian">
+        <h3>Chinese</h3>
+        <ul>
+          <li><h4>Hakka Noodles</h4><div class="cost"><span>Half <b><i class="estimate" aria-label="Approximately">≈</i>₹90</b></span><span>Full <b>₹140</b></span></div></li>
+          <li><h4>Paneer Noodles</h4><div class="cost"><span>Half <b>₹100</b></span><span>Full <b>₹140</b></span></div></li>
+          <li><h4>Singapuri Noodles</h4><div class="cost"><span>Half <b><i class="estimate" aria-label="Approximately">≈</i>₹130</b></span><span>Full <b>₹170</b></span></div></li>
+          <li><h4>Veg Manchurian Dry</h4><div class="cost"><span> <b>₹140</b></span></div></li>
+          <li><h4>Veg Manchurian Gravy</h4><div class="cost"><span> <b>₹150</b></span></div></li>
+          <li><h4>Chilli Potato</h4><div class="cost"><span> <b>₹140</b></span></div></li>
+          <li><h4>Paneer Chilli Dry</h4><div class="cost"><span> <b>₹160</b></span></div></li>
+          <li><h4>Paneer Chilli Gravy</h4><div class="cost"><span> <b>₹160</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="asian">
+        <h3>Momos</h3>
+        <ul>
+          <li><h4>Steamed Paneer Momos</h4><div class="cost"><span> <b>₹110</b></span></div></li>
+          <li><h4>Fried Paneer Momos</h4><div class="cost"><span> <b>₹120</b></span></div></li>
+          <li><h4>Kurkure Paneer Momos</h4><div class="cost"><span> <b>₹150</b></span></div></li>
+          <li><h4>Afghani Paneer Momos</h4><div class="cost"><span> <b>₹150</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="salad">
+        <h3>Salads &amp; rice</h3>
+        <ul>
+          <li><h4>Sweet Corn</h4><div class="cost"><span> <b>₹100</b></span></div></li>
+          <li><h4>Peanut Salad</h4><div class="cost"><span> <b>₹130</b></span></div></li>
+          <li><h4>Crispy Sweet Corn</h4><div class="cost"><span> <b>₹150</b></span></div></li>
+          <li><h4>Veg Salad</h4><div class="cost"><span> <b>₹220</b></span></div></li>
+          <li><h4>Mushroom Salad</h4><div class="cost"><span> <b>₹220</b></span></div></li>
+          <li><h4>Mix Salad</h4><div class="cost"><span> <b>₹240</b></span></div></li>
+          <li><h4>Veg Rice Salad</h4><div class="cost"><span> <b>₹230</b></span></div></li>
+          <li><h4>Mix Rice Salad</h4><div class="cost"><span> <b>₹240</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="drinks">
+        <h3>Mojitos</h3>
+        <ul>
+          <li><h4>Mint Mojito</h4><div class="cost"><span> <b>₹80</b></span></div></li>
+          <li><h4>Blue Heaven Mojito</h4><div class="cost"><span> <b>₹80</b></span></div></li>
+          <li><h4>Passion Fruit Mojito</h4><div class="cost"><span> <b>₹80</b></span></div></li>
+          <li><h4>Vanilla Mojito</h4><div class="cost"><span> <b>₹80</b></span></div></li>
+          <li><h4>Watermelon Mojito</h4><div class="cost"><span> <b>₹80</b></span></div></li>
+          <li><h4>Green Apple Mojito</h4><div class="cost"><span> <b>₹80</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="drinks">
+        <h3>Shakes</h3>
+        <ul>
+          <li><h4>Butterscotch Shake</h4><div class="cost"><span> <b>₹90</b></span></div></li>
+          <li><h4>Blackcurrant Shake</h4><div class="cost"><span> <b>₹90</b></span></div></li>
+          <li><h4>Strawberry Shake</h4><div class="cost"><span> <b>₹90</b></span></div></li>
+          <li><h4>Vanilla Shake</h4><div class="cost"><span> <b>₹90</b></span></div></li>
+          <li><h4>Chocolate Shake</h4><div class="cost"><span> <b>₹100</b></span></div></li>
+          <li><h4>Oreo Shake</h4><div class="cost"><span> <b>₹110</b></span></div></li>
+          <li><h4>KitKat Shake</h4><div class="cost"><span> <b>₹110</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="drinks">
+        <h3>Coffee</h3>
+        <ul>
+          <li><h4>Hot Coffee</h4><div class="cost"><span> <b>₹50</b></span></div></li>
+          <li><h4>Classic Cold Coffee</h4><div class="cost"><span> <b>₹100</b></span></div></li>
+          <li><h4>Hazelnut Cold Coffee</h4><div class="cost"><span> <b>₹120</b></span></div></li>
+          <li><h4>Caramel Cold Coffee</h4><div class="cost"><span> <b>₹120</b></span></div></li>
+        </ul>
+      </section>
+      <section class="group" data-group="dessert">
+        <h3>Desserts</h3>
+        <ul>
+          <li><h4>Choco Lava Cake</h4><div class="cost"><span> <b>₹100</b></span></div></li>
+          <li><h4>Vanilla Ice Cream</h4><div class="cost"><span> <b>₹50</b></span></div></li>
+          <li><h4>Strawberry Ice Cream</h4><div class="cost"><span> <b>₹50</b></span></div></li>
+          <li><h4>Butterscotch Ice Cream</h4><div class="cost"><span> <b>₹60</b></span></div></li>
+        </ul>
+      </section>
+    </section>
+    <section class="info">
+      <div class="wrap columns">
+        <div id="about">
+          <h2>About us</h2>
+          <p>Pizza Treat’s is a self-service pizza shop near the Charkhi Dadri bus stand. Look for the red and green sign and order at the counter.</p>
+          <p>We make pizzas with fresh dough, from a simple cheese Margherita to a spicy paneer pizza. You can also pick up a wrap, share a plate of momos or try a cold coffee.</p>
+          <a class="more" href="about.html">More about Pizza Treat’s</a>
+        </div>
+        <div id="visit">
+          <h2>Contact us</h2>
+          <address>Near the bus stand<br>Charkhi Dadri, Haryana</address>
+          <p><strong>Opening hours</strong><br><time datetime="09:30">9:30 AM</time> – <time datetime="21:00">9:00 PM</time></p>
+          <div class="contact-actions"><a href="tel:+919991888664" class="phone"><svg aria-hidden="true"><use href="#handset"/></svg>999-1888-664</a>
+          <a class="btn light maps" href="https://www.google.com/maps/search/?api=1&amp;query=Pizza%20Treat%27s%20Near%20Bus%20Stand%20Charkhi%20Dadri%20Haryana" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pin"/></svg>Open Google Maps</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="name" href="#home">Pizza Treat’s</a><small>Student project · Pizza image for illustration</small><a href="#home">Back to top</a></footer>
+</body>
+</html>
